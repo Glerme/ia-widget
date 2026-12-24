@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Guilherme"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Painel unificado de uso, limites (5h e semanal), reset e status para Claude, Codex, Gemini/Antigravity, OpenCode e Ollama com tema nativo do KDE Plasma.",
+        "EnabledByDefault": true,
+        "Icon": "ai-usage-hub",
+        "Id": "org.kde.plasma.iausage",
+        "License": "GPL-3.0-or-later",
+        "Name": "AI Usage Hub",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": []
+}

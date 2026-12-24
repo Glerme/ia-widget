@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="refreshInterval" type="Int">
+      <default>5</default>
+    </entry>
+    <entry name="displayMode" type="String">
+      <default>used</default>
+    </entry>
+    <entry name="panelStyle" type="String">
+      <default>rings</default>
+    </entry>
+    <entry name="panelWindow" type="String">
+      <default>highest</default>
+    </entry>
+    <entry name="showPacingMarkers" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="timeAwareColors" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showDisconnected" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="enableNotifications" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="notifyThreshold" type="Int">
+      <default>90</default>
+    </entry>
+    <entry name="ollamaUrl" type="String">
+      <default>http://127.0.0.1:11434</default>
+    </entry>
+    <entry name="enableClaude" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableCodex" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableGemini" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableOpencode" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableOllama" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableCursor" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="panelProviders" type="String">
+      <default>claude,codex,gemini</default>
+    </entry>
+  </group>
+</kcfg>
